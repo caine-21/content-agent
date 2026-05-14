@@ -1,0 +1,40 @@
+{
+  "_comment": "weights 决定总分公式: total = click*w_click + emotion*w_emotion + info*w_info。platform 切换使用对应预设。",
+  "default": {
+    "weights": {
+      "click":       0.50,
+      "emotion":     0.30,
+      "information": 0.20
+    },
+    "expected_hits": 2
+  },
+  "platforms": {
+    "douyin": {
+      "weights": {
+        "click":       0.55,
+        "emotion":     0.30,
+        "information": 0.15
+      },
+      "expected_hits": 2,
+      "_note": "抖音点击率权重更高，标题情绪化 > 信息密度"
+    },
+    "xiaohongshu": {
+      "weights": {
+        "click":       0.30,
+        "emotion":     0.25,
+        "information": 0.45
+      },
+      "expected_hits": 2,
+      "_note": "小红书信息密度权重更高，用户更看重干货感"
+    },
+    "shipinhao": {
+      "weights": {
+        "click":       0.40,
+        "emotion":     0.25,
+        "information": 0.35
+      },
+      "expected_hits": 2,
+      "_note": "视频号偏中性，干货 + 情绪并重"
+    }
+  }
+}

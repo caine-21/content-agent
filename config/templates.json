@@ -1,0 +1,69 @@
+{
+  "_comment": "每个 style 按 topic_type 分组。占位符: {subject} {topic} {n} {task} {time} {metric} {num} {hook}",
+  "informational": {
+    "tool":   [
+      "实测{subject}：{hook}，我整理了这几个关键点",
+      "{subject}完整拆解：从原理到实用，看这一篇就够了",
+      "{n}个维度测评{subject}，结论让我意外"
+    ],
+    "method": [
+      "关于{topic}，这{n}个细节大多数人都没注意到",
+      "{topic}完整版：步骤 / 误区 / 实际效果全说清楚",
+      "我把{topic}拆成了{n}步，每步都有验证"
+    ],
+    "review": [
+      "{subject}横评：{n}个维度，结论来了",
+      "我花{time}测完这{n}款，{subject}真实排名在这里",
+      "{subject}深度对比：和你想的可能不一样"
+    ],
+    "story":  [
+      "拆解{topic}背后的逻辑，不只是运气",
+      "他是怎么做到{topic}的，我梳理了这几个关键点",
+      "{topic}：完整路径拆解，可复用"
+    ]
+  },
+  "emotional": {
+    "tool":   [
+      "我用{subject}做了一个实验，结果有点离谱",
+      "说真的，{subject}出来之后我有点慌",
+      "用了{subject}以后，我再也回不去了（不是夸张）"
+    ],
+    "method": [
+      "我用{topic}之前，完全没想到会这样",
+      "为什么这么多人在用{topic}，今天我试了一下",
+      "说实话，{topic}比我想象的难（也比我想象的有用）"
+    ],
+    "review": [
+      "我测了{n}款{subject}，最后被这个结果震了一下",
+      "花了{time}测{subject}，说几句大实话",
+      "为什么大家都在推{subject}，我测完之后懂了"
+    ],
+    "story":  [
+      "看到{topic}，我突然意识到自己落后了多少",
+      "他做到了{topic}，我研究了三天，找到了关键",
+      "为什么同样做视频，差距能这么大（{topic}）"
+    ]
+  },
+  "result": {
+    "tool":   [
+      "靠{subject}，我把{task}的时间压缩到了{time}",
+      "用{subject}之后，我的{metric}直接涨了{num}倍",
+      "{subject}帮我省掉了{task}，每天多出{time}"
+    ],
+    "method": [
+      "用{topic}之后，我的{metric}从0做到了{num}",
+      "同样的{task}，用这个方法只需要{time}",
+      "我拆解了{n}个版本的{topic}，{metric}稳定提升"
+    ],
+    "review": [
+      "测完{n}款{subject}，这是我真实选择的那个",
+      "{subject}对比结果：{metric}差了{num}倍",
+      "{time}测完{subject}，我的最终答案在这里"
+    ],
+    "story":  [
+      "复盘{topic}：{n}个可复用的关键动作",
+      "他用{time}做到了{topic}，路径就这几步",
+      "我拆解了{topic}，{n}个关键动作，{metric}每次都稳"
+    ]
+  }
+}

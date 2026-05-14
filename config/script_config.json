@@ -1,0 +1,25 @@
+{
+  "tone_descriptions": {
+    "干货": "informational, data-driven, educational, direct and efficient delivery",
+    "情绪": "emotional, relatable, first-person experience, evokes curiosity or resonance",
+    "故事": "narrative-driven, character arc, problem-solution structure, personal journey"
+  },
+  "visual_styles": {
+    "干货": {
+      "douyin":      "clean tech aesthetic, minimal UI elements, high contrast dark background, sharp typography, blue accent lights, cinematic 9:16",
+      "xiaohongshu": "clean flat lay, soft neutral tones, minimal workspace, warm white light, modern productivity aesthetic",
+      "shipinhao":   "professional clean, neutral grays, subtle blue tones, corporate trustworthy, clear text overlays"
+    },
+    "情绪": {
+      "douyin":      "dynamic close-up face shots, expressive emotions, vivid saturated colors, kinetic energy, motion blur accents",
+      "xiaohongshu": "warm golden hour light, soft bokeh background, cozy lifestyle, pastel pinks and creams, intimate close-up",
+      "shipinhao":   "authentic candid moments, natural daylight, genuine expressions, relatable everyday environments"
+    },
+    "故事": {
+      "douyin":      "before-after split composition, dramatic lighting transition, cinematic color grade, emotional arc visual",
+      "xiaohongshu": "photo journal style, warm vintage filter, personal diary aesthetic, soft shadows, intimate framing",
+      "shipinhao":   "documentary style, honest natural light, medium shots, chronological visual storytelling"
+    },
+    "default": "clean modern aesthetic, consistent soft lighting, professional quality, 9:16 portrait orientation"
+  }
+}

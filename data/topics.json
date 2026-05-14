@@ -1,0 +1,212 @@
+[
+  {
+    "topic": "ChatGPT新功能发布：可以直接生成视频了",
+    "source": "mock_weibo_hot",
+    "heat": 94,
+    "tags": ["AI", "工具", "效率", "ChatGPT"]
+  },
+  {
+    "topic": "Sora正式开放，普通人能用吗",
+    "source": "mock_weibo_hot",
+    "heat": 91,
+    "tags": ["AI", "视频", "工具", "创作"]
+  },
+  {
+    "topic": "AI自动剪辑软件测评：真的能替代剪映吗",
+    "source": "mock_douyin_trend",
+    "heat": 88,
+    "tags": ["AI", "视频", "工具", "测评"]
+  },
+  {
+    "topic": "用AI一天做了100条短视频，结果是这样的",
+    "source": "mock_douyin_trend",
+    "heat": 87,
+    "tags": ["AI", "创作", "效率", "短视频"]
+  },
+  {
+    "topic": "Gemini 2.0发布，和ChatGPT比谁更强",
+    "source": "mock_weibo_hot",
+    "heat": 85,
+    "tags": ["AI", "工具", "测评", "ChatGPT"]
+  },
+  {
+    "topic": "国产AI大模型最新排行，哪个最好用",
+    "source": "mock_douyin_trend",
+    "heat": 83,
+    "tags": ["AI", "工具", "测评", "国产"]
+  },
+  {
+    "topic": "AI写脚本 vs 人工写脚本：对比实测",
+    "source": "mock_douyin_trend",
+    "heat": 81,
+    "tags": ["AI", "创作", "脚本", "测评"]
+  },
+  {
+    "topic": "抖音AI创作者月入10万，他是怎么做到的",
+    "source": "mock_douyin_trend",
+    "heat": 89,
+    "tags": ["创作", "变现", "短视频", "AI"]
+  },
+  {
+    "topic": "Claude 3.5发布，AI编程能力再次突破",
+    "source": "mock_weibo_hot",
+    "heat": 79,
+    "tags": ["AI", "工具", "编程", "测评"]
+  },
+  {
+    "topic": "AI配音工具哪个最自然，6款横评",
+    "source": "mock_douyin_trend",
+    "heat": 78,
+    "tags": ["AI", "工具", "视频", "测评"]
+  },
+  {
+    "topic": "用Notion AI管理内容日历，效率翻倍",
+    "source": "mock_douyin_trend",
+    "heat": 72,
+    "tags": ["AI", "工具", "效率", "创作"]
+  },
+  {
+    "topic": "小红书AI图文创作教程，零基础也能做",
+    "source": "mock_xiaohongshu_hot",
+    "heat": 76,
+    "tags": ["AI", "创作", "图文", "小红书"]
+  },
+  {
+    "topic": "视频号爆款公式拆解：3个共同特征",
+    "source": "mock_douyin_trend",
+    "heat": 82,
+    "tags": ["创作", "短视频", "运营", "爆款"]
+  },
+  {
+    "topic": "AI数字人直播带货，效果究竟怎么样",
+    "source": "mock_weibo_hot",
+    "heat": 86,
+    "tags": ["AI", "直播", "变现", "数字人"]
+  },
+  {
+    "topic": "2025年自媒体人必学的5个AI工具",
+    "source": "mock_douyin_trend",
+    "heat": 80,
+    "tags": ["AI", "工具", "创作", "效率"]
+  },
+  {
+    "topic": "OpenAI o3发布，推理能力有多强",
+    "source": "mock_weibo_hot",
+    "heat": 77,
+    "tags": ["AI", "工具", "ChatGPT", "推理"]
+  },
+  {
+    "topic": "抖音算法最新变化，这几类视频被压流了",
+    "source": "mock_douyin_trend",
+    "heat": 84,
+    "tags": ["短视频", "运营", "算法", "抖音"]
+  },
+  {
+    "topic": "一个人做IP：选题、拍摄、剪辑全流程",
+    "source": "mock_douyin_trend",
+    "heat": 75,
+    "tags": ["创作", "短视频", "IP", "效率"]
+  },
+  {
+    "topic": "AI绘画工具Midjourney v7上线，变化太大了",
+    "source": "mock_weibo_hot",
+    "heat": 73,
+    "tags": ["AI", "工具", "绘画", "创作"]
+  },
+  {
+    "topic": "月均涨粉10万的AI号，内容策略全拆解",
+    "source": "mock_douyin_trend",
+    "heat": 90,
+    "tags": ["AI", "创作", "运营", "短视频"]
+  },
+  {
+    "topic": "Cursor AI编程实测：写完整项目需要多久",
+    "source": "mock_weibo_hot",
+    "heat": 71,
+    "tags": ["AI", "工具", "编程", "测评"]
+  },
+  {
+    "topic": "短视频标题公式大全：让点击率提升3倍",
+    "source": "mock_douyin_trend",
+    "heat": 83,
+    "tags": ["创作", "短视频", "运营", "爆款"]
+  },
+  {
+    "topic": "AI工具月费太贵？这几个免费替代品真的好用",
+    "source": "mock_douyin_trend",
+    "heat": 79,
+    "tags": ["AI", "工具", "效率", "测评"]
+  },
+  {
+    "topic": "个人IP冷启动：0粉账号30天涨粉5000的方法",
+    "source": "mock_douyin_trend",
+    "heat": 85,
+    "tags": ["创作", "运营", "IP", "短视频"]
+  },
+  {
+    "topic": "AI语音克隆技术现在有多可怕",
+    "source": "mock_weibo_hot",
+    "heat": 92,
+    "tags": ["AI", "技术", "语音", "安全"]
+  },
+  {
+    "topic": "这款保湿面霜我用了三瓶，皮肤状态肉眼可见的变好了",
+    "source": "mock_douyin_trend",
+    "heat": 91,
+    "tags": ["货带", "护肤", "产品", "好物", "推荐"]
+  },
+  {
+    "topic": "月薪5000也能用的平价好物，这几件我反复回购",
+    "source": "mock_douyin_trend",
+    "heat": 88,
+    "tags": ["货带", "好物", "平价", "产品", "推荐"]
+  },
+  {
+    "topic": "买了无数款发膜，只有这一款让我头发从稻草变柔顺",
+    "source": "mock_douyin_trend",
+    "heat": 86,
+    "tags": ["货带", "护发", "产品", "好物", "带货"]
+  },
+  {
+    "topic": "家里囤了这个零食之后，外卖订单直接少了一半",
+    "source": "mock_douyin_trend",
+    "heat": 84,
+    "tags": ["货带", "零食", "产品", "好物", "带货"]
+  },
+  {
+    "topic": "运动后必备！这款蛋白棒口感不像健康食品",
+    "source": "mock_douyin_trend",
+    "heat": 82,
+    "tags": ["货带", "健身", "产品", "好物", "推荐"]
+  },
+  {
+    "topic": "深圳藏了一家超低调日料，人均80吃到撑",
+    "source": "mock_douyin_trend",
+    "heat": 93,
+    "tags": ["探店", "日料", "餐厅", "美食", "打卡"]
+  },
+  {
+    "topic": "这家咖啡店连续3个月排队，我终于进去了",
+    "source": "mock_douyin_trend",
+    "heat": 90,
+    "tags": ["探店", "咖啡", "打卡", "美食", "种草"]
+  },
+  {
+    "topic": "前海新开的泰国菜，踩雷还是惊喜？我替你去吃了",
+    "source": "mock_douyin_trend",
+    "heat": 87,
+    "tags": ["探店", "泰国菜", "餐厅", "美食", "测评"]
+  },
+  {
+    "topic": "隐藏在写字楼里的港式茶餐厅，本地人才知道",
+    "source": "mock_douyin_trend",
+    "heat": 85,
+    "tags": ["探店", "港式", "餐厅", "美食", "打卡"]
+  },
+  {
+    "topic": "人均30的火锅，但味道我给90分",
+    "source": "mock_douyin_trend",
+    "heat": 89,
+    "tags": ["探店", "火锅", "平价", "美食", "种草"]
+  }
+]
